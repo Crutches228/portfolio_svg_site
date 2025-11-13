@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Портфолио начинающего веб-дизайнера. Анимации, SVG, CSS Grid.">
+    <meta name="keywords" content="портфолио, web design, svg, css, grid, flexbox, анимация">
+    <title>Моё Портфолио</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+<body>
+    <!-- Header -->
+    <header>
+        <div class="logo">
+            <svg width="50" height="50" viewBox="0 0 100 100">
+                <circle cx="50" cy="50" r="40" stroke="#333" stroke-width="5" fill="transparent"/>
+                <text x="50%" y="55%" text-anchor="middle" fill="#333" font-size="24px" font-family="Arial" dy=".3em">M</text>
+            </svg>
+        </div>
+        <nav>
+            <ul>
+                <li><a href="#about">О себе</a></li>
+                <li><a href="#skills">Навыки</a></li>
+                <li><a href="#projects">Проекты</a></li>
+                <li><a href="#contacts">Контакты</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- About -->
+    <section id="about" class="about">
+        <h1>Обо мне</h1>
+        <div class="about-content">
+            <img src="images/photo1.jpg" alt="Фото автора">
+            <p>Привет! Я начинающий веб-дизайнер, увлечённый SVG и анимациями. Создаю адаптивные сайты с красивыми визуальными эффектами.</p>
+            <img src="images/photo2.jpg" alt="Дополнительное фото">
+        </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="skills">
+        <h1>Навыки</h1>
+        <div class="skills-cards">
+            <div class="card">
+                <img src="icons/html.svg" alt="HTML5">
+                <p>HTML5</p>
+            </div>
+            <div class="card">
+                <img src="icons/css.svg" alt="CSS3">
+                <p>CSS3</p>
+            </div>
+            <div class="card">
+                <img src="icons/js.svg" alt="JavaScript">
+                <p>JavaScript</p>
+            </div>
+            <div class="card">
+                <img src="icons/svg.svg" alt="SVG">
+                <p>SVG</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="projects">
+        <h1>Проекты</h1>
+        <div class="projects-grid">
+            <div class="project-card">
+                <img src="images/project1.png" alt="Проект 1">
+                <h3>Проект 1</h3>
+                <p>Описание проекта 1.</p>
+            </div>
+            <div class="project-card">
+                <img src="images/project2.png" alt="Проект 2">
+                <h3>Проект 2</h3>
+                <p>Описание проекта 2.</p>
+            </div>
+            <div class="project-card">
+                <img src="images/project3.png" alt="Проект 3">
+                <h3>Проект 3</h3>
+                <p>Описание проекта 3.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contacts -->
+    <section id="contacts" class="contacts">
+        <h1>Контакты</h1>
+        <div class="contacts-icons">
+            <a href="mailto:email@example.com"><img src="icons/mail.svg" alt="Email"></a>
+            <a href="tel:+79000000000"><img src="icons/phone.svg" alt="Телефон"></a>
+            <a href="https://github.com/" target="_blank"><img src="icons/github.svg" alt="GitHub"></a>
+            <a href="https://linkedin.com/" target="_blank"><img src="icons/linkedin.svg" alt="LinkedIn"></a>
+        </div>
+    </section>
+
+    <!-- Наверх -->
+    <button id="scrollTopBtn">Наверх</button>
+</body>
+</html>
